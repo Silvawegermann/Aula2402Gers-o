@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Mudança de Cor</title>
+</head>
+<body>
+    <h2>Escolha a Cor do Fundo</h2>
+
+    <button onclick="mudarCor('blue')">Azul</button>
+    <button onclick="mudarCor('green')">Verde</button>
+    <button onclick="mudarCor('purple')">Roxo</button>
+    <button onclick="mudarCor('yellow')">Amarelo</button>
+    <button onclick="mudarCor('orange')">Laranja</button>
+    <button onclick="mudarCor('pink')">Rosa</button>
+    <button onclick="mudarCor('cyan')">Ciano</button>
+
+
+    <br>
+    <br>
+
+    <div class="card">
+    </div>
+
+<!--Bloco JavaScript-->
+<script>
+    function mudarCor(cor) {
+        document.body.style.backgroundColor = cor;
+    }
+
+</script>
+</body>
+</html>
+
+
+
+git config --local user.name "Beatriz497-ui"
+git config --local user.email "beatriz.t.santos8@aluno.senai.br"
+
+git init
+git add .
+git commit -m "primeira versao"
+git branch -M main
+git remote add origin https://github.com/Beatriz497-ui/Projeto_Final.git
+git push -u origin main
+
+# Fim do Dia:
+git add .
+git commit -m "primeira versao"
+git push -u origin main

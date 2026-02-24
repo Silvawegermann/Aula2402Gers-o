@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Mudança de Cor</title>
+</head>
+<body>
+
+<script>
+    function contarVogais(texto) {
+        let contador = 0;
+        const vogais = "aeiouAEIOU";
+
+        for (let i = 0; i < texto.length; i++) {
+            if (vogais.includes(texto[i])) {
+                contador++;
+            }
+        }
+
+        return contador;
+    }
+
+    let resultado = contarVogais("Olá Mundo");
+    console.log("Quantidade de vogais:", resultado);
+</script>
+
+</body>
+</html>

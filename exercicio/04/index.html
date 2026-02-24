@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Mudança de Cor</title>
+</head>
+<body>
+
+<script>
+    function calcularMedia(numeros) {
+        if (numeros.length === 0) {
+            return 0; // evita divisão por zero
+        }
+
+        let soma = 0;
+
+        for (let i = 0; i < numeros.length; i++) {
+            soma += numeros[i];
+        }
+
+        return soma / numeros.length;
+    }
+
+    // Exemplo de uso
+    let valores = [10, 8, 7, 9, 6];
+    console.log("Média:", calcularMedia(valores)); // 8
+</script>
+
+</body>
+</html>
